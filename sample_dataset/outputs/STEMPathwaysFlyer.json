@@ -1,0 +1,47 @@
+{
+  "title": "Parsippany -Troy Hills STEM Pathways",
+  "outline": [
+    {
+      "heading": "Mission Statement:",
+      "level": "H3",
+      "page": 1,
+      "lang": "de"
+    },
+    {
+      "heading": "PATHWAY OPTIONS",
+      "level": "H3",
+      "page": 1,
+      "lang": "pt"
+    },
+    {
+      "heading": "REGULAR PATHWAY",
+      "level": "H2",
+      "page": 1,
+      "lang": "de"
+    },
+    {
+      "heading": "DISTINCTION PATHWAY",
+      "level": "H2",
+      "page": 1,
+      "lang": "de"
+    },
+    {
+      "heading": "Goals:",
+      "level": "H3",
+      "page": 1,
+      "lang": "ca"
+    },
+    {
+      "heading": "Elective Course Offerings",
+      "level": "H3",
+      "page": 2,
+      "lang": "en"
+    },
+    {
+      "heading": "What Colleges Say!",
+      "level": "H1",
+      "page": 2,
+      "lang": "en"
+    }
+  ]
+}
